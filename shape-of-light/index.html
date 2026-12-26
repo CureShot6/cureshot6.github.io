@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shape of Light, Mehmet Kürşat Aktaş (cure.visual)</title>
+  <meta name="description" content="A black hole that is calculated, not drawn: the path of light is solved for every pixel in real time. By Mehmet Kürşat Aktaş (cure.visual)." />
+  <meta name="theme-color" content="#050606" />
+  <link rel="canonical" href="https://www.mehmetkursataktas.com/shape-of-light/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Shape of Light, Mehmet Kürşat Aktaş (cure.visual)" />
+  <meta property="og:description" content="A black hole that is calculated, not drawn: the path of light is solved for every pixel in real time. By Mehmet Kürşat Aktaş (cure.visual)." />
+  <meta property="og:url" content="https://www.mehmetkursataktas.com/shape-of-light/" />
+  <meta property="og:image" content="https://www.mehmetkursataktas.com/media/share/shape-of-light.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="/orb.png" />
+  <script type="module" crossorigin src="/assets/main-D9cd4rwg.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-BWEsNdkd.css">
+</head>
+<body>
+  <!-- cursor -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__ring"></div>
+    <div class="cursor__dot"></div>
+    <div class="cursor__read mono"><span data-read-1></span><span data-read-2></span></div>
+  </div>
+
+  <!-- hover preview for the work index -->
+  <div class="preview" aria-hidden="true">
+    <div class="preview__inner">
+      <video data-p="umur" src="/media/umurbey/latency.mp4" muted loop playsinline preload="none"></video>
+      <img data-p="shape" src="/media/Gargantua_155868.webp" alt="" />
+      <img data-p="star" src="/media/star.webp" alt="" />
+      <video data-p="ferro" src="/media/ferrofluid.mp4" muted loop playsinline preload="none"></video>
+      <video data-p="glass" src="/media/knot.mp4" muted loop playsinline preload="none"></video>
+      <div class="preview__eq" data-p="miller"><span>Δτ = Δt √(1 − r<sub>s</sub>/r)</span><em>in production</em></div>
+      <div class="preview__eq" data-p="aurora"><span>F = q (v × B)</span><em>in production</em></div>
+    </div>
+  </div>
+
+  <header class="bar mono">
+    <a class="bar__name" href="/" aria-label="cure.visual, home">cure<i class="bar__dot" data-brand-dot></i>visual</a>
+    <div class="bar__clocks" data-hud-wrap>
+      <span><i data-hud-l1>t</i> <b data-hud-1>00:00.00</b></span>
+      <span class="accent"><i data-hud-l2>τ</i> <b data-hud-2>00:00.00</b></span>
+    </div>
+    <nav class="bar__nav">
+      <a href="/#work">Work</a>
+      <a href="/#practice">Practice</a>
+      <a href="/#about">About</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </header>
+  <span class="brand-dot" data-brand-orb aria-hidden="true"></span>
+  <div class="veil" aria-hidden="true"></div>
+
+  <main id="top" data-page="shape-of-light">
+    <section class="hero hero--project hero--round" data-hero="project">
+      <div class="hero__object" data-object data-mass data-probe="photons" data-probe-label="&lt;b>Light&lt;/b>Your cursor aims the green beam.">
+        <video src="/media/shape/approach.mp4" poster="/media/shape/approach-poster.webp" muted loop playsinline preload="none" aria-label="A black hole with a glowing disk that bends over and under its shadow"></video>
+      </div>
+      <h1 class="hero__name" data-name data-title="Shape of Light" data-title-tall="Shape|of Light" data-law="b = 3√3 M" data-law-tall="b = 3√3 M"><span>Shape</span> <span>of Light<i class="stop" data-stop></i></span></h1>
+    </section>
+    <section class="intro">
+      <div class="label mono"><span>(01)</span><span>General relativity</span><span class="label__r">2026</span></div>
+      <div class="intro__grid">
+        <p class="intro__lead" data-rise>Gravity bends light. Close to a black hole it bends so far that light can run in a circle. Here that bending is not painted, it is calculated for every pixel<i class="stop" data-stop></i></p>
+        <div class="intro__side"><p>The grains around the picture above follow the same law. They come from the left, and only the distance at which they pass decides what happens: far away they bend a little, close by they fall in, and just between the two they circle.</p></div>
+        <div class="intro__facts" data-probe="rows"><dl class="facts mono"><div><dt>Field</dt><dd>General relativity</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Limit</dt><dd class="accent">b<sub>c</sub> = 3√3 · M</dd></div><div><dt>Tools</dt><dd>TouchDesigner, POPs, GLSL</dd></div><div><dt>Format</dt><dd>1080 × 1920, 60 frames per second</dd></div></dl></div>
+      </div>
+    </section>
+    <section class="lens">
+      <div class="label mono"><span>(02)</span><span>One calculation, two images</span></div>
+      <div class="lens__grid">
+        <div class="lens__side" data-sticky><h2 data-rise>Look under the light<i class="stop" data-stop></i></h2><p>Every ray brings back more than a colour. It also knows where it crossed the disk, so the same calculation can draw a measured grid instead of gas.</p>
+<p>Move over the picture: the grid shows how space is bent below the light.</p></div>
+        <div class="film lens__view" style="aspect-ratio: 9 / 16" data-film data-mass data-probe="frame" data-wipe="/media/shape/lines.webp">
+          <img src="/media/shape/render.webp" alt="The glowing disk of the black hole rising over its shadow" loading="lazy" />
+          <span class="sr">The same view as white lines: a measured grid, bent by gravity</span>
+        </div>
+      </div>
+    </section>
+    <section class="steps">
+      <div class="label mono"><span>(03)</span><span>How it works</span></div>
+      <ol class="steps__list" data-probe="rows">
+        <li><span class="mono n">1</span><h3>Threads<i class="stop" data-stop></i></h3><p>In the first version, 4,000 photons fly past the hole as particles and each one follows the real path of light. 764 of them fell in. The theory expects about 750.</p><span class="mono v accent">764 / 750</span></li>
+        <li><span class="mono n">2</span><h3>Backwards<i class="stop" data-stop></i></h3><p>For the image I turned it around. A ray leaves the camera through every pixel and is followed back until it meets the gas, the sky or the hole.</p><span class="mono v accent">a = −3M h² x / r⁵</span></li>
+        <li><span class="mono n">3</span><h3>Gas<i class="stop" data-stop></i></h3><p>The disk is a thin volume of hot gas. The inside runs faster than the outside, so its streaks are always being stretched. Doppler shift and gravitational redshift can be turned up and down.</p><span class="mono v accent">v ∝ 1/√r</span></li>
+        <li><span class="mono n">4</span><h3>Spin<i class="stop" data-stop></i></h3><p>One switch lets the hole rotate. The shadow is no longer a circle then, it goes flat on one side.</p><span class="mono v accent">a = 0.9</span></li>
+      </ol>
+    </section>
+    <section class="shots">
+      <div class="label mono"><span>(04)</span><span>Films and stills</span></div>
+      <div class="shots__grid">
+        <figure class="shot" style="--col: 1 / span 5; --drop: 0" data-seat>
+          <div class="film" style="aspect-ratio: 9 / 16" data-film data-mass data-probe="frame"><video src="/media/shape/skim.mp4" poster="/media/shape/skim-poster.webp" muted loop playsinline preload="none" aria-label="Low over the disk. The arc is the back of the disk, lifted into view by gravity."></video></div>
+          <figcaption>Low over the disk. The arc is the back of the disk, lifted into view by gravity<i class="stop" data-stop></i></figcaption>
+        </figure>
+        <figure class="shot" style="--col: 7 / span 6; --drop: 26vh" data-seat>
+          <div class="film" style="aspect-ratio: 9 / 16" data-film data-mass data-probe="frame"><video src="/media/shape/grid.mp4" poster="/media/shape/grid-poster.webp" muted loop playsinline preload="none" aria-label="The same rays, drawn as a grid of rings and spokes. The thin lines are the sky."></video></div>
+          <figcaption>The same rays, drawn as a grid of rings and spokes. The thin lines are the sky<i class="stop" data-stop></i></figcaption>
+        </figure>
+        <figure class="shot" style="--col: 1 / -1; --drop: 0" data-seat>
+          <div class="film" style="aspect-ratio: 16 / 9" data-film data-mass data-probe="frame"><img src="/media/shape/surface.webp" alt="The surface of the disk stretching towards a huge dark shadow" loading="lazy" /></div>
+          <figcaption>Close to the edge, 3840 × 2160<i class="stop" data-stop></i></figcaption>
+        </figure>
+        <figure class="shot" style="--col: 2 / span 5; --drop: 0" data-seat>
+          <div class="film" style="aspect-ratio: 9 / 16" data-film data-mass data-probe="frame"><img src="/media/shape/pencil.webp" alt="The black hole as a pencil drawing made of fine hatching" loading="lazy" /></div>
+          <figcaption>A third output: the light becomes hatching, thicker where it is dark<i class="stop" data-stop></i></figcaption>
+        </figure>
+        <figure class="shot" style="--col: 8 / span 5; --drop: 22vh" data-seat>
+          <div class="film" style="aspect-ratio: 9 / 16" data-film data-mass data-probe="frame"><video src="/media/shape/reel.mp4" poster="/media/shape/reel-poster.webp" muted loop playsinline preload="none" aria-label="From the grid to the light"></video></div>
+          <figcaption>From the grid to the light<i class="stop" data-stop></i></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="credits">
+      <div class="label mono"><span>(05)</span><span>Credits</span></div>
+      <dl class="facts mono"><div><dt>Concept, code, image</dt><dd>Mehmet Kürşat Aktaş</dd></div><div><dt>Year</dt><dd>2026</dd></div></dl>
+    </section>
+    <section class="next">
+      <div class="label mono"><span>Next project</span><span class="label__r">03 / 07</span></div>
+      <a class="next__title" href="/star-equilibrium/" data-mass>Star Equilibrium<i class="stop" data-stop></i></a>
+      <div class="next__probe" data-probe="swarm"></div>
+    </section>
+    <footer class="foot">
+      <div class="contact__row mono">
+        <a href="/#contact">Write to me</a>
+        <a href="https://www.instagram.com/cure.visual/" target="_blank" rel="noopener">Instagram</a>
+        <a href="/#work">All work</a>
+        <span>© 2026 Mehmet Kürşat Aktaş</span>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
